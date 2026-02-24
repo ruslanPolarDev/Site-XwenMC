@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XwenMC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="logo.png" alt="Логотип XwenMC">
+            <nav>
+                <ul>
+                    <li><a href="#main">Главная</a></li>
+                    <li><a href="#shop">Магазин</a></li>
+                    <li><a href="#forum">Форум</a></li>
+                    <li><a href="#info">Инфо</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="main" class="hero">
+        <div class="container">
+            <h1>Добро пожаловать на XwenMC!</h1>
+            <p>Лучший сервер Minecraft с радужными никлами и многое другое.</p>
+            <a href="#shop" class="btn">Перейти в Магазин</a>
+        </div>
+    </section>
+
+    <section id="shop">
+        <div class="container">
+            <h2>Магазин</h2>
+            <form action="checkout.php" method="POST">
+                <input type="text" name="username" placeholder="Введите никнейм..." required>
+                <button type="submit">Проверить и оплатить</button>
+            </form>
+            <div class="products-grid">
+                <!-- Пример карточки товара -->
+                <div class="product-card">
+                    <img src="donate_1.png" alt="Donate 1">
+                    <p>Радужный ник</p>
+                    <p>$5.00</p>
+                    <button onclick="addToCart('rainbow_nick', 5)">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="forum">
+        <div class="container">
+            <h2>Форум</h2>
+            <p>Свяжитесь с нами: support@xwenmc.com</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
